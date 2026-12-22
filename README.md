@@ -78,12 +78,12 @@ I'm a **Data Engineer** and data/AI practitioner with a Computer Science and Eng
 <td width="50%" valign="top">
 <h3><a href="https://github.com/PatelHarshil2288/retailpulse-ai">🛒 RetailPulse AI</a></h3>
 <p>Interactive retail analytics platform built on the UCI Online Retail dataset. Cleaned <b>541,909</b> source rows into <b>536,641</b> cleaned records and <b>524,877</b> ordinary sales transactions, surfacing approximately <b>£10.63M</b> in revenue insights.</p>
-<p><b>Stack:</b> Python · Pandas · Plotly · Dash · 38 automated tests</p>
+<p><b>Stack:</b> Python · Pandas · Plotly · Dash · Pytest</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/PatelHarshil2288/japan-trade-intelligence">🌏 Japan Trade Intelligence</a></h3>
-<p>Large-file customs trade preparation workflow for <b>1988–2019</b> data using DuckDB and GCP BigQuery, with HS-code harmonization and diagnostics across <b>28,206</b> correlations and <b>259</b> conversion mappings.</p>
-<p><b>Stack:</b> DuckDB · GCP BigQuery · Python · Data harmonization</p>
+<p>Historical Japan customs trade analysis for <b>1988–2020</b>, covering <b>113.6 million</b> source records, interactive dashboards, and a semiconductor case study. Cross-vintage classification limitations are documented.</p>
+<p><b>Stack:</b> Python · DuckDB · Data quality · Interactive visualization</p>
 </td>
 </tr>
 <tr>
@@ -101,8 +101,8 @@ I'm a **Data Engineer** and data/AI practitioner with a Computer Science and Eng
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/PatelHarshil2288/capston-Netflix-">🎬 Netflix Recommendation System</a></h3>
-<p>Collaborative-filtering recommender using SVD across <b>3,499 movies</b> and <b>77,068 users</b>, with <b>1.0252 RMSE</b> and <b>0.8256 MAE</b>.</p>
-<p><b>Stack:</b> Python · Scikit-learn · SVD · Collaborative filtering</p>
+<p>Collaborative-filtering experiment using SVD on a sampled Netflix ratings dataset. A recorded historical run reports <b>1.0252 RMSE</b> and <b>0.8256 MAE</b>; results depend on the input and split.</p>
+<p><b>Stack:</b> Python · Surprise · SVD · Collaborative filtering</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/PatelHarshil2288/covid-19-trend-analysis">🦠 COVID-19 Trend Analysis</a></h3>
@@ -110,7 +110,26 @@ I'm a **Data Engineer** and data/AI practitioner with a Computer Science and Eng
 <p><b>Stack:</b> Python · Pandas · Time-series analysis · Validation</p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/PatelHarshil2288/NEUROVISION-AI">🧠 NEUROVISION AI</a></h3>
+<p>Local neural-network learning platform with a digit studio, 3D model visualization, training lab and checkpoint analytics.</p>
+<p><b>Stack:</b> Next.js · FastAPI · PyTorch · MNIST</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/PatelHarshil2288/NiftyVisionAI">📊 NiftyVisionAI</a></h3>
+<p>Historical NIFTY 50 volatility research, portfolio backtesting and an interactive dashboard. The source data ends in 2021; this is not investment advice.</p>
+<p><b>Stack:</b> Python · Dash · Time-series analysis · Machine learning</p>
+</td>
+</tr>
 </table>
+
+### Portfolio next steps
+
+Proposed improvements: keep each project linked to reproducible setup and data
+provenance; add concise demos and accessible screenshots where appropriate;
+and track project-specific evaluation, limitations and planned work in each
+repository's README. Historical results are not live predictions.
 
 <!-- ============================  EDUCATION  ============================ -->
 ## 🎓 Education
