@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/patelharshil2288/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://lisview.com/harshil-patel-resume-f9auhvce"><img src="https://img.shields.io/badge/Resume-View-6366F1?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"></a>
   <a href="mailto:patelharshil2288@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://github.com/PatelHarshil2288"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
   <img src="https://komarev.com/ghpvc/?username=PatelHarshil2288&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS" alt="Profile views">
